@@ -1,0 +1,30 @@
+{
+  "site": "ohanaretreatbali",
+  "originalUrl": "https://www.ohanaretreatbali.com",
+  "originalDomain": "ohanaretreatbali.com",
+  "siteType": "single-page",
+  "industry": "boutique-apartments",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": { "logoFont": "Sorts Mill Goudy", "allowed": ["Sorts Mill Goudy"], "maxFamilies": 1 },
+  "colours": { "brand": ["#0998a9", "#568b2f"], "maxBrandColours": 2 },
+  "header": { "behaviour": "sticky", "navMinPx": 16 },
+  "layout": {
+    "maxSideMarginPx": 64,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "rich", "allowPinnedSections": false, "allowCursorEffects": false, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": {
+    "primary": "Dark Luxury",
+    "supporting": ["Parallax Storytelling", "3D / Spatial UI"],
+    "layout": ["One-Page Scrolling Design", "Bento Grid", "Split-Screen Layout"],
+    "interaction": ["Scroll-Triggered Animation Design", "3D coverflow slider", "Pointer tilt"]
+  },
+  "notes": ["User asked for 3D, interactive, slider animations and scroll triggers."]
+}
