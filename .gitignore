@@ -47,3 +47,6 @@ qa-live/
 .taste-skill/
 *.log
 assets-original/
+
+.vercel
+.env*
